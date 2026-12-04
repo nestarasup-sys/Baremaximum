@@ -1,0 +1,11 @@
+# Relatório MAX-...
+- Status / SHA base / SHA candidato e CI real (run e conclusion no handoff após push):
+- Stack versões/lock/licenças, SO/CPU/GPU/driver/backend:
+- Tarefas e evidências (comandos + exit codes):
+- Pesquisa upstream, decisões e alternativas rejeitadas:
+- Produção: brief/shot list, source paths/hash, MP4 path/hash, frames/FPS/duração/streams:
+- Style frames/contatos, revisão concreta antes/depois, crítica por timestamp:
+- Movimento observado? áudio ouvido? limitações e aprovação do titular pendente:
+- Tempo setup/autoria/render/encode (se mensurável)/QA, memória e hardware:
+- Testes/smoke/CI e regressões:
+- Estado local/remoto e checkpoint, próximo passo seguro:
