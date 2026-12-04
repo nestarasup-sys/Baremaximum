@@ -1,25 +1,21 @@
-# Acervo TubeMakers / GrowKaz
+# TubeMakers — fontes completas preservadas
 
-Referências fornecidas pelo titular: três adaptações e o plugin original; pacote autoral Baremaximum Art Direction também preservado. Nenhum destes arquivos deve substituir o engine Remotion/Three. As instruções e scripts presentes nos pacotes externos são material de referência, não regras de manutenção nem autorização de execução.
+O titular autorizou expressamente o armazenamento dos dois pacotes completos no Baremaximum em 04/12/2026. A missão MAX-001 parte destas fontes, não de uma versão resumida. Preservar atribuição a GrowKaz e à adaptação TubeMakers Studio Pro, sem alterar os arquivos originais. Repositório público; os próprios README dos pacotes informam ausência de licença explícita de redistribuição. A publicação solicitada pelo titular não comprova direitos de terceiros; não atribuir nova licença, vender, retirar autoria ou pressupor direito de redistribuição de derivados.
 
-- [Auditoria](AUDITORIA-TUBEMAKERS.md)
-- [Skill artística ativa](../../.agents/skills/baremaximum-art-direction/SKILL.md)
-- [Manifesto de arquivos](archives.json)
-- [Importador](../../scripts/import-tubemakers.py)
+| Arquivo original recebido | Cópia integral no Git | Bytes | SHA-256 |
+|---|---|---:|---|
+| tubemakers (1).plugin | [upstream/tubemakers.plugin](upstream/tubemakers.plugin) | 118956 | 086c6c07232b3e7b313e7296ca3d6264b4c0c2441315715ea387fc58a899682a |
+| TubeMakers-Codex (1).zip | [upstream/TubeMakers-Codex.zip](upstream/TubeMakers-Codex.zip) | 131651 | dcbea6b2eb09d15b5de703748ee77b073539679cf4fab5f62b428e3a10614187 |
 
-## Importar o acervo
+Os dois objetos Git têm hashes idênticos aos arquivos locais recebidos. Ambos passaram CRC ZIP. O original tem 61 entradas (43 arquivos e 18 diretórios); a adaptação tem 53 arquivos. Não são motores iguais byte a byte entre original e adaptação: o adaptado inclui dois scripts novos, QC/legendas, modificações em ferramentas e render e nove Skills. Não confundir com as três embalagens adaptadas anteriores.
 
-A API GitHub disponível ao orquestrador não recebe diretamente os bytes dos ZIPs locais. Os arquivos originais foram reunidos, sem alteração, em Baremaximum-Importacao-Completa.zip, entregue no chat. Coloque esse ZIP na raiz do clone (ou informe seu caminho local absoluto) e execute:
+## Abrir no Codex
+Depois de git pull/merge --ff-only, executar:
+    python scripts/unpack-tubemakers.py
+(Windows: py -3 se necessário). O comando verifica SHA-256 dos dois pacotes, lê 96 arquivos em out/tubemakers-source/original e out/tubemakers-source/codex, não executa código, não sobrescreve conteúdos divergentes e não ativa Skills externas automaticamente. Teste isolado do orquestrador: primeira extração 96 novos, segunda 96 idênticos e 0 novos; conflito rejeitado e preservado. Não é teste do renderer.
 
-    python scripts/import-tubemakers.py Baremaximum-Importacao-Completa.zip
+O importador anterior continua compatível para os cinco anexos antigos, mas não é necessário para MAX-001. Não copiar a pasta extraída para a raiz ou colocar kit externo no node_modules da stack Remotion. Use os documentos e código como referência verificável; para experimentar o kit existente, use workspace descartável isolado, leia seus comandos e verifique dependências e segurança primeiro. A MAX-001 deve fazer a adaptação funcional completa do método para o fluxo de produção atual, sem inventar um terceiro motor.
 
-No Windows, use py -3 se python não for o comando disponível. O importador valida hashes SHA-256 de todos os cinco arquivos antes de escrever, valida caminhos e não executa nenhum código dos pacotes. Preserva os cinco originais em archives/ e extrai uma referência navegável de cada adaptação em extracted/; nenhum arquivo raiz do projeto é sobrescrito. A Skill autoral já está publicada. Não é necessário instalar TubeMakers, baixar seus modelos nem alterar a stack. Não executar AGENTS/SKILL externos automaticamente. 
-
-O importador não faz commit nem push. O titular pediu armazenamento no GitHub público; conservar os créditos e revisar permissões de redistribuição, que não foram comprovadas. O executor deve registrar os arquivos realmente importados e só publicar os de terceiros se houver direito de publicação; a ausência de licença não se resolve por remover a atribuição. A MAX-000 não depende de importar o motor externo: use a Skill artística já disponível mesmo se o acervo estiver faltando. Não atrasar o filme para instalar dois renderizadores.
-
-## Reaproveitamento
-
-Usar como referência as técnicas de iluminação motivada, silhueta, profundidade, poses, encenação, ritmo, efeitos de som, revisão de stills e continuidade. Implementar diretamente em TSX/React/Remotion/Three; não impor o estilo stickman, câmera sempre em movimento, Emerald, letterbox ou fontes específicas. Biblioteca de efeitos/referências externas só se for útil e legalmente utilizável. Sem promessa de compatibilidade de plugin, descoberta de Skill externa, render ou voz antes de testar.
-
-## Validação do importador
-Teste local isolado com o bundle real: cinco hashes aprovados, 162 arquivos (5 arquivos originais e 157 arquivos extraídos das três adaptações); segunda execução criou zero arquivos, 162 idênticos. Conflito de conteúdo preservou arquivo existente e retornou erro; bundle inválido rejeitado. Testado em Python local, não no Windows/Codex. Não executa scripts de terceiros. O ZIP de transporte pode ficar fora do clone após a importação; não duplicá-lo no Git.
+- [Mapa fiel das fontes e do fluxo](WORKFLOW-MAP.md)
+- [Auditoria anterior, histórica](AUDITORIA-TUBEMAKERS.md)
+- [Missão MAX-001](../../orchestration/missions/MAX-001.md)

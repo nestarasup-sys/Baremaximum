@@ -40,3 +40,5 @@ As Skills oficiais do Remotion são instaladas localmente pelo comando documenta
 O [acervo TubeMakers](references/tubemakers/README.md) é referência separada do runtime. O bundle local foi importado e validado, mas seus arquivos originais/extraídos permanecem fora do Git até que os direitos de redistribuição estejam comprovados. Não executar código de pacotes externos.
 
 Uso pessoal não concede licença de redistribuição para dependências, fontes, modelos, áudio, vídeo ou referências. Não versionar `node_modules`, caches, mídia pessoal, fontes sem direito ou segredos. O benchmark `benchmarks/PREMIUM-20.md` permanece congelado.
+
+MAX-000 foi aceita tecnicamente; MAX-001 READY. Ver [STATUS](orchestration/STATUS.md) para evidências e avaliação artística ainda pendente.

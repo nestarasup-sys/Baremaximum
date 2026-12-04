@@ -17,3 +17,6 @@ O renderer liga servidor em loopback e verifica contenção lexical e realpath d
 
 ## Decisão atualizada
 Titular autorizou organizar os pacotes e aplicar a competência artística antes da MAX-000. A Skill autoral fica ativa no repo; o motor TubeMakers é referência separada, sem instalação automática, sem duplicar o pipeline Remotion. Preservar integralmente atribuição e pacotes originais. Não há licença de redistribuição comprovada; importação local não equivale a concessão de direitos de terceiros. A conexão GitHub não aceita arquivos binários locais diretamente; os cinco pacotes ficam prontos para importação pelo Codex conforme README desta pasta. A comparação inicial incluirá as instruções artísticas, portanto não é teste isolado do efeito da Skill. O benchmark fixo não muda.
+
+## Atualização MAX-001
+O titular pediu publicar explicitamente os dois pacotes integrais. As cópias exatas original e Codex agora estão em upstream/, com SHA-256 verificados; a limitação antiga de transferência foi resolvida. O método completo será adaptado conforme WORKFLOW-MAP e MAX-001; não é só consulta estética resumida. Licença de redistribuição continua não comprovada; preservar autoria e atribuição. Nenhum motor externo foi executado nesta preparação.
