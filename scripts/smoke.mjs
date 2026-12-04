@@ -26,7 +26,7 @@ if (!/Premium20\s+30\s+1280x720\s+600\s+\(20\.00 sec\)/.test(compositions)) {
 }
 
 const mp4 = resolve(out, 'seed-smoke.mp4');
-run(process.execPath, [cli, 'render', 'src/index.tsx', 'Seed', mp4, '--frames=0-4', '--codec=h264', '--gl=swiftshader']);
+run(process.execPath, [cli, 'render', 'src/index.tsx', 'Seed', mp4, '--frames=0-4', '--codec=h264', '--gl=swangle']);
 if (statSync(mp4).size === 0) throw new Error('Smoke MP4 is empty');
 const probe = JSON.parse(run('ffprobe', ['-v', 'error', '-count_frames', '-select_streams', 'v:0', '-show_entries', 'stream=codec_name,width,height,r_frame_rate,nb_read_frames', '-of', 'json', mp4]));
 const stream = probe.streams?.[0];
@@ -36,7 +36,7 @@ if (!stream || stream.codec_name !== 'h264' || stream.width !== 1280 || stream.h
 
 const still = (frame, filename) => {
   const target = resolve(out, filename);
-  run(process.execPath, [cli, 'still', 'src/index.tsx', 'Seed', target, `--frame=${frame}`, '--image-format=png', '--gl=swiftshader']);
+  run(process.execPath, [cli, 'still', 'src/index.tsx', 'Seed', target, `--frame=${frame}`, '--image-format=png', '--gl=swangle']);
   return target;
 };
 const f90a = still(90, 'f90-a.png');

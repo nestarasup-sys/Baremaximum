@@ -6,7 +6,7 @@ Estúdio audiovisual pessoal programável por IA, com **Remotion + React/TypeScr
 
 ## Ambiente validado
 
-MAX-000 instala e valida o stack nesta máquina: Node 24 LTS, npm, Remotion `4.0.548`, React `19.3.1`, React Three Fiber `9.2.0` e Three.js `0.178.0`. Os pacotes `remotion` e `@remotion/*` são fixados na mesma versão no `package.json`/lockfile. Render local usa ANGLE; o smoke da CI usa SwiftShader. O uso declarado é individual e pessoal; verifique [elegibilidade e termos oficiais do Remotion](https://www.remotion.dev/docs/license/faq) antes de outro contexto de uso.
+MAX-000 instala e valida o stack nesta máquina: Node 24 LTS, npm, Remotion `4.0.548`, React `19.3.1`, React Three Fiber `9.2.0` e Three.js `0.178.0`. Os pacotes `remotion` e `@remotion/*` são fixados na mesma versão no `package.json`/lockfile. Render local usa ANGLE; o smoke da CI usa `swangle`, recomendado pelo Remotion 4.0 para máquinas sem GPU. O uso declarado é individual e pessoal; verifique [elegibilidade e termos oficiais do Remotion](https://www.remotion.dev/docs/license/faq) antes de outro contexto de uso.
 
 ## Começar
 
