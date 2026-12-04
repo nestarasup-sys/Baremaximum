@@ -17,3 +17,6 @@ A estrutura e a cena-fonte de teste estão publicadas. **Ainda não existe insta
 - src/ contém seed TSX nativo; projetos e componentes de produção crescerão conforme resultados reais. public/local/ e out/ são locais e ignorados.
 
 Uso exclusivamente pessoal; repo público não implica licença de redistribuição de dependências, fontes, modelos ou mídia. Não há serviço pago obrigatório, contas de terceiros, SaaS, motor gráfico próprio ou editor próprio planejados como pré-requisitos.
+
+## Direção artística e acervo de referência
+A [Skill artística](.agents/skills/baremaximum-art-direction/SKILL.md) complementa a produção desde MAX-000: decupagem, luz, materiais, tipografia e revisão. [Acervo TubeMakers](references/tubemakers/README.md) contém auditoria, inventário e importador para os pacotes originais, separados do runtime; nenhum segundo motor é obrigatório. Os binários só estarão no clone após importação local.

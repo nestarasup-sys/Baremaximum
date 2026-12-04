@@ -1,0 +1,27 @@
+{
+  "TubeMakers-Codex(1).zip": {
+    "sha256": "dcbea6b2eb09d15b5de703748ee77b073539679cf4fab5f62b428e3a10614187",
+    "entries": 53,
+    "extract": "codex"
+  },
+  "TubeMakers-ChatGPT-Skill(1).zip": {
+    "sha256": "0b1452bfec71537d4a27a74815e57e0770089ceabca7852e3fb02da70278587a",
+    "entries": 49,
+    "extract": "chatgpt"
+  },
+  "TubeMakers-Plugin(1).zip": {
+    "sha256": "cc81552f89e807168bb66df6fe0f30c19d023b74f29ce40be708533aa704fd59",
+    "entries": 55,
+    "extract": "plugin"
+  },
+  "Baremaximum-Direcao-Artistica.zip": {
+    "sha256": "6723999b0254410d0a1795f7577742ffe16c0ba149740950afc57a8a93d5a7d6",
+    "entries": 6,
+    "extract": null
+  },
+  "tubemakers.plugin": {
+    "sha256": "086c6c07232b3e7b313e7296ca3d6264b4c0c2441315715ea387fc58a899682a",
+    "entries": 61,
+    "extract": null
+  }
+}
