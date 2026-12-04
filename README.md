@@ -4,19 +4,39 @@ Estúdio audiovisual pessoal programável por IA, com **Remotion + React/TypeScr
 
 **Meta:** vídeos bonitos, originais e editáveis em poucos minutos quando a complexidade permitir. Qualidade visual antes de infraestrutura. Low-poly refinado, tipografia cinética, geometria premium, visualizações educativas e motion design; fotorrealismo não é requisito.
 
-## Começar
-1. Abra a pasta vazia dedicada ao Baremaximum no Codex e use [Prompt 01 — integração](orchestration/prompts/01-integration.md). Ele sincroniza esta main e verifica o ambiente, sem executar missão.
-2. Use [Prompt 02 — execução](orchestration/prompts/02-execution.md) para executar a missão apontada por [CURRENT](orchestration/missions/CURRENT.md).
-3. Ao trocar de conversa do ChatGPT, use [Prompt 03 — sucessão](orchestration/prompts/03-orchestrator.md). O repositório é a memória do projeto.
+## Ambiente validado
 
-## Estado inicial
-A estrutura e a cena-fonte de teste estão publicadas. **Ainda não existe instalação validada, lockfile, MP4 renderizado ou CI**. A MAX-000 instala a stack oficial, valida o seed e entrega um filme real de 20 s. Não apresentar a cena-fonte como vídeo concluído. A documentação de comandos operacionais será atualizada com os comandos realmente testados.
+MAX-000 instala e valida o stack nesta máquina: Node 24 LTS, npm, Remotion `4.0.548`, React `19.3.1`, React Three Fiber `9.2.0` e Three.js `0.178.0`. Os pacotes `remotion` e `@remotion/*` são fixados na mesma versão no `package.json`/lockfile. Render local usa ANGLE; o smoke da CI usa SwiftShader. O uso declarado é individual e pessoal; verifique [elegibilidade e termos oficiais do Remotion](https://www.remotion.dev/docs/license/faq) antes de outro contexto de uso.
+
+## Começar
+
+```powershell
+npm ci
+npm run dev
+npm test
+```
+
+- `npm run dev` abre o Remotion Studio.
+- `npm run typecheck` valida os tipos TypeScript.
+- `npm test` roda typecheck, metadata das composições, smoke H.264 de cinco frames, decode/probe e render de stills fora de ordem.
+- `npm run still -- Premium20 out/review/frame-060.png --frame=60 --image-format=png` gera um still.
+- `npm run render -- Premium20 out/Baremaximum-Premium-20.mp4 --codec=h264 --crf=18` renderiza a peça de 20 s pelo renderer oficial.
+
+O trabalho artístico está em [Premium20.tsx](src/compositions/Premium20.tsx) e a decupagem em [shot-list.md](productions/premium20/shot-list.md). A composição Seed de 4 s é uma prova técnica, não o filme final. Arquivos de render e checkpoints ficam em `out/`, fora do Git.
+
+## Fluxo de trabalho
+
+1. Abra a pasta dedicada do Baremaximum no Codex e use [Prompt 01 — integração](orchestration/prompts/01-integration.md). Ele sincroniza `main` e verifica o ambiente sem iniciar missão.
+2. Use [Prompt 02 — execução](orchestration/prompts/02-execution.md) para executar a missão apontada por [CURRENT](orchestration/missions/CURRENT.md).
+3. Ao trocar de conversa do ChatGPT, use [Prompt 03 — sucessão](orchestration/prompts/03-orchestrator.md). O repositório e checkpoints locais são a memória do projeto.
 
 - [Arquitetura](orchestration/ARCHITECTURE.md) · [Direção visual](orchestration/STYLE-BIBLE.md) · [Roadmap](orchestration/ROADMAP.md) · [Estado](orchestration/STATUS.md)
-- [Regras de manutenção](AGENTS.md) · [Skill de produção](.agents/skills/baremaximum-video/SKILL.md) · [Teste visual fixo](benchmarks/PREMIUM-20.md)
-- src/ contém seed TSX nativo; projetos e componentes de produção crescerão conforme resultados reais. public/local/ e out/ são locais e ignorados.
+- [Regras de manutenção](AGENTS.md) · [Skill de produção](.agents/skills/baremaximum-video/SKILL.md) · [Skill artística](.agents/skills/baremaximum-art-direction/SKILL.md) · [Teste visual fixo](benchmarks/PREMIUM-20.md)
 
-Uso exclusivamente pessoal; repo público não implica licença de redistribuição de dependências, fontes, modelos ou mídia. Não há serviço pago obrigatório, contas de terceiros, SaaS, motor gráfico próprio ou editor próprio planejados como pré-requisitos.
+## Skills oficiais e acervo de referência
 
-## Direção artística e acervo de referência
-A [Skill artística](.agents/skills/baremaximum-art-direction/SKILL.md) complementa a produção desde MAX-000: decupagem, luz, materiais, tipografia e revisão. [Acervo TubeMakers](references/tubemakers/README.md) contém auditoria, inventário e importador para os pacotes originais, separados do runtime; nenhum segundo motor é obrigatório. Os binários só estarão no clone após importação local.
+As Skills oficiais do Remotion são instaladas localmente pelo comando documentado `npx remotion skills add`. Fonte, versão, hashes, estado de licença e exclusão do Git estão em [remotion-skills.md](references/remotion-skills.md). A [Skill artística](.agents/skills/baremaximum-art-direction/SKILL.md) complementa a produção com decupagem, materiais, luz, tipografia e revisão.
+
+O [acervo TubeMakers](references/tubemakers/README.md) é referência separada do runtime. O bundle local foi importado e validado, mas seus arquivos originais/extraídos permanecem fora do Git até que os direitos de redistribuição estejam comprovados. Não executar código de pacotes externos.
+
+Uso pessoal não concede licença de redistribuição para dependências, fontes, modelos, áudio, vídeo ou referências. Não versionar `node_modules`, caches, mídia pessoal, fontes sem direito ou segredos. O benchmark `benchmarks/PREMIUM-20.md` permanece congelado.

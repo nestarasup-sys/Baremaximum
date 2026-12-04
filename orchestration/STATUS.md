@@ -1,7 +1,5 @@
-# Estado — MAX-000 READY
+# Estado — MAX-000 REVIEW
 
-Bootstrap remoto: 04/12/2026. Projeto separado do BareMinimum; repo público, uso pessoal. Existe apenas estrutura inicial, seed TSX não executado, prompts, direção visual e primeiro contrato. Não há lockfile nem CI inicial; ambiente local não validado. Consulta npm no ambiente ChatGPT falhou por DNS EAI_AGAIN; Codex deve resolver dependências a partir de versões oficiais compatíveis e testar localmente. A integração inicial não cria vídeo nem implementa missão.
+MAX-000 foi executada em 2026-12-04 sobre a base `c0799790c1f23e53f4977ec5abb6c63eb703a16b`. Stack Remotion 4.0.548 + React/Three/R3F, CI smoke e documentação adicionados. A peça nativa Premium20 foi renderizada localmente: 1280x720, 30 fps, 600 frames, H.264, 20 segundos exatos. Testes, auditoria e decode passaram. Acervo importado segue local por licença de redistribuição não comprovada.
 
-Missão ativa: MAX-000. Meta: primeiro filme premium 20 s, Remotion + Three.js nativos, preview/MP4 real e inspeção, evitando abstrações. Aprovação estética do titular pendente. Próximo passo: Prompt 01 no clone vazio, depois Prompt 02. Nenhuma MAX-001 ativada.
-
-Atualização antes da MAX-000: titular autorizou aplicar competência artística imediatamente. Skill baremaximum-art-direction e referências publicadas, auditoria e importador dos cinco arquivos recebidos em references/tubemakers e scripts/. Arquivos binários originais ainda aguardam transferência local via bundle; não alegar acervo importado. MAX-000 READY, A00 adicionado; benchmark intacto, sem dependência ou engine novo. Descoberta da Skill e render continuam pendentes.
+A revisão estética do titular/orquestrador está pendente. Não marcar DONE nem iniciar MAX-001 até essa revisão. Ver evidências, comandos, limites de QA e artefatos em `orchestration/reports/MAX-000.md`; vídeo e stills estão em `out/` local.
