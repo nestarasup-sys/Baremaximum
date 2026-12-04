@@ -1,0 +1,20 @@
+{
+  "title": "A cidade que não esfria",
+  "duration": 43.9,
+  "timelineSource": "faster-whisper small, pt, matched script; manual semantic refinements",
+  "shots": [
+    {"id":"s001","start":0.0,"end":4.0,"line":"Por que a cidade continua quente depois do pôr do sol?","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"wide skyline; title; hold into dusk"},
+    {"id":"s002","start":4.0,"end":9.6,"line":"Asfalto e concreto absorvem energia de dia","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"pavement insert with stored-heat markings"},
+    {"id":"s003","start":9.6,"end":10.72,"line":"e a liberam devagar à noite.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"three animated heat paths rise from surface"},
+    {"id":"s004","start":10.72,"end":15.04,"line":"Prédios altos podem reduzir a circulação de ar.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"3D building canyon with a horizontal air path"},
+    {"id":"s005","start":15.04,"end":18.0,"line":"Com menos árvores, há menos sombra","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"3D block with reduced canopy"},
+    {"id":"s006","start":18.0,"end":21.5,"line":"e evaporação para refrescar o ambiente.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"leaf mass expands; cooling cue"},
+    {"id":"s007","start":21.5,"end":29.94,"line":"Nos Estados Unidos, a EPA estima noites urbanas de um a três graus Celsius mais quentes que as áreas vizinhas.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"animated +1–3°C chart labelled EPA / EUA"},
+    {"id":"s008","start":29.94,"end":33.5,"line":"A diferença varia entre bairros.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"varied block map; planting changes"},
+    {"id":"s009","start":33.5,"end":36.02,"line":"Árvores, telhados refletivos","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"tree canopy paired with light roof"},
+    {"id":"s010","start":36.02,"end":39.76,"line":"e superfícies permeáveis ajudam a reduzi-la.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"permeable pavement with descending water marks"},
+    {"id":"s011","start":39.76,"end":43.9,"line":"O asfalto continua liberando calor no escuro.","scene":"CidadeQueNaoEsfria","set":"same-night-block","visual":"fixed skyline; heat rings slowly settle"}
+  ],
+  "music": [{"start":0,"end":43.9,"mood":"calm","intensity":0.45,"source":"local kit music.py; no network"}],
+  "sfx": [{"start":21.5,"cue":"pop","purpose":"metric appears","source":"local kit sfx.py"}]
+}

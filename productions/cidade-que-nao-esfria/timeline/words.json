@@ -1,0 +1,430 @@
+{
+ "source": "whisper:small+script",
+ "words": [
+  {
+   "word": "Por",
+   "start": 0.0,
+   "end": 0.21
+  },
+  {
+   "word": "que",
+   "start": 0.21,
+   "end": 0.42
+  },
+  {
+   "word": "a",
+   "start": 0.42,
+   "end": 0.64
+  },
+  {
+   "word": "cidade",
+   "start": 0.64,
+   "end": 0.92
+  },
+  {
+   "word": "continua",
+   "start": 0.92,
+   "end": 1.66
+  },
+  {
+   "word": "quente",
+   "start": 1.66,
+   "end": 2.12
+  },
+  {
+   "word": "depois",
+   "start": 2.12,
+   "end": 2.56
+  },
+  {
+   "word": "do",
+   "start": 2.56,
+   "end": 2.86
+  },
+  {
+   "word": "pôr",
+   "start": 2.86,
+   "end": 3.16
+  },
+  {
+   "word": "do",
+   "start": 3.16,
+   "end": 3.28
+  },
+  {
+   "word": "sol?",
+   "start": 3.28,
+   "end": 3.62
+  },
+  {
+   "word": "Asfalto",
+   "start": 4.56,
+   "end": 5.32
+  },
+  {
+   "word": "e",
+   "start": 5.32,
+   "end": 5.48
+  },
+  {
+   "word": "concreto",
+   "start": 5.48,
+   "end": 5.98
+  },
+  {
+   "word": "absorvem",
+   "start": 5.98,
+   "end": 6.78
+  },
+  {
+   "word": "energia",
+   "start": 6.78,
+   "end": 7.38
+  },
+  {
+   "word": "de",
+   "start": 7.38,
+   "end": 7.66
+  },
+  {
+   "word": "dia",
+   "start": 7.66,
+   "end": 7.98
+  },
+  {
+   "word": "e",
+   "start": 7.98,
+   "end": 8.12
+  },
+  {
+   "word": "a",
+   "start": 8.12,
+   "end": 8.2
+  },
+  {
+   "word": "liberam",
+   "start": 8.2,
+   "end": 8.66
+  },
+  {
+   "word": "devagar",
+   "start": 8.66,
+   "end": 9.12
+  },
+  {
+   "word": "à",
+   "start": 9.12,
+   "end": 9.24
+  },
+  {
+   "word": "noite.",
+   "start": 9.24,
+   "end": 9.56
+  },
+  {
+   "word": "Prédios",
+   "start": 10.72,
+   "end": 11.18
+  },
+  {
+   "word": "altos",
+   "start": 11.18,
+   "end": 11.74
+  },
+  {
+   "word": "podem",
+   "start": 11.74,
+   "end": 12.12
+  },
+  {
+   "word": "reduzir",
+   "start": 12.12,
+   "end": 12.76
+  },
+  {
+   "word": "a",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "word": "circulação",
+   "start": 12.88,
+   "end": 13.58
+  },
+  {
+   "word": "de",
+   "start": 13.58,
+   "end": 13.88
+  },
+  {
+   "word": "ar.",
+   "start": 13.88,
+   "end": 14.2
+  },
+  {
+   "word": "Com",
+   "start": 15.04,
+   "end": 15.4
+  },
+  {
+   "word": "menos",
+   "start": 15.4,
+   "end": 15.74
+  },
+  {
+   "word": "árvores,",
+   "start": 15.74,
+   "end": 16.28
+  },
+  {
+   "word": "há",
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "word": "menos",
+   "start": 16.9,
+   "end": 17.14
+  },
+  {
+   "word": "sombra",
+   "start": 17.14,
+   "end": 17.74
+  },
+  {
+   "word": "e",
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "word": "evaporação",
+   "start": 17.94,
+   "end": 18.74
+  },
+  {
+   "word": "para",
+   "start": 18.74,
+   "end": 19.02
+  },
+  {
+   "word": "refrescar",
+   "start": 19.02,
+   "end": 19.76
+  },
+  {
+   "word": "o",
+   "start": 19.76,
+   "end": 19.94
+  },
+  {
+   "word": "ambiente.",
+   "start": 19.94,
+   "end": 20.42
+  },
+  {
+   "word": "Nos",
+   "start": 21.5,
+   "end": 21.74
+  },
+  {
+   "word": "Estados",
+   "start": 21.74,
+   "end": 22.2
+  },
+  {
+   "word": "Unidos,",
+   "start": 22.2,
+   "end": 22.72
+  },
+  {
+   "word": "a",
+   "start": 23.26,
+   "end": 23.38
+  },
+  {
+   "word": "EPA",
+   "start": 23.38,
+   "end": 23.56
+  },
+  {
+   "word": "estima",
+   "start": 23.56,
+   "end": 24.08
+  },
+  {
+   "word": "noites",
+   "start": 24.08,
+   "end": 24.56
+  },
+  {
+   "word": "urbanas",
+   "start": 24.56,
+   "end": 25.22
+  },
+  {
+   "word": "de",
+   "start": 25.22,
+   "end": 25.38
+  },
+  {
+   "word": "um",
+   "start": 25.38,
+   "end": 25.52
+  },
+  {
+   "word": "a",
+   "start": 25.52,
+   "end": 25.62
+  },
+  {
+   "word": "três",
+   "start": 25.62,
+   "end": 25.92
+  },
+  {
+   "word": "graus",
+   "start": 25.92,
+   "end": 26.36
+  },
+  {
+   "word": "Celsius",
+   "start": 26.36,
+   "end": 26.8
+  },
+  {
+   "word": "mais",
+   "start": 26.8,
+   "end": 27.28
+  },
+  {
+   "word": "quentes",
+   "start": 27.28,
+   "end": 27.8
+  },
+  {
+   "word": "que",
+   "start": 27.8,
+   "end": 28.12
+  },
+  {
+   "word": "as",
+   "start": 28.12,
+   "end": 28.28
+  },
+  {
+   "word": "áreas",
+   "start": 28.28,
+   "end": 28.54
+  },
+  {
+   "word": "vizinhas.",
+   "start": 28.54,
+   "end": 29.2
+  },
+  {
+   "word": "A",
+   "start": 29.94,
+   "end": 30.48
+  },
+  {
+   "word": "diferença",
+   "start": 30.48,
+   "end": 30.98
+  },
+  {
+   "word": "varia",
+   "start": 30.98,
+   "end": 31.6
+  },
+  {
+   "word": "entre",
+   "start": 31.6,
+   "end": 31.84
+  },
+  {
+   "word": "bairros.",
+   "start": 31.84,
+   "end": 32.54
+  },
+  {
+   "word": "Árvores,",
+   "start": 33.5,
+   "end": 34.0
+  },
+  {
+   "word": "telhados",
+   "start": 34.48,
+   "end": 34.98
+  },
+  {
+   "word": "refletivos",
+   "start": 34.98,
+   "end": 35.8
+  },
+  {
+   "word": "e",
+   "start": 35.8,
+   "end": 36.02
+  },
+  {
+   "word": "superfícies",
+   "start": 36.02,
+   "end": 36.7
+  },
+  {
+   "word": "permeáveis",
+   "start": 36.7,
+   "end": 37.5
+  },
+  {
+   "word": "ajudam",
+   "start": 37.5,
+   "end": 38.08
+  },
+  {
+   "word": "a",
+   "start": 38.08,
+   "end": 38.22
+  },
+  {
+   "word": "reduzi-la.",
+   "start": 38.22,
+   "end": 39.76
+  },
+  {
+   "word": "O",
+   "start": 39.76,
+   "end": 39.92
+  },
+  {
+   "word": "asfalto",
+   "start": 39.92,
+   "end": 40.5
+  },
+  {
+   "word": "continua",
+   "start": 40.5,
+   "end": 41.06
+  },
+  {
+   "word": "liberando",
+   "start": 41.06,
+   "end": 41.74
+  },
+  {
+   "word": "calor",
+   "start": 41.74,
+   "end": 42.06
+  },
+  {
+   "word": "no",
+   "start": 42.06,
+   "end": 42.4
+  },
+  {
+   "word": "escuro.",
+   "start": 42.4,
+   "end": 42.92
+  }
+ ]
+}

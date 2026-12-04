@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.62,
+  "text": "Por que a cidade continua quente depois do pôr do sol?"
+ },
+ {
+  "i": 1,
+  "start": 4.56,
+  "end": 9.56,
+  "text": "Asfalto e concreto absorvem energia de dia e a liberam devagar à noite."
+ },
+ {
+  "i": 2,
+  "start": 10.72,
+  "end": 14.2,
+  "text": "Prédios altos podem reduzir a circulação de ar."
+ },
+ {
+  "i": 3,
+  "start": 15.04,
+  "end": 20.42,
+  "text": "Com menos árvores, há menos sombra e evaporação para refrescar o ambiente."
+ },
+ {
+  "i": 4,
+  "start": 21.5,
+  "end": 29.2,
+  "text": "Nos Estados Unidos, a EPA estima noites urbanas de um a três graus Celsius mais quentes que as áreas vizinhas."
+ },
+ {
+  "i": 5,
+  "start": 29.94,
+  "end": 32.54,
+  "text": "A diferença varia entre bairros."
+ },
+ {
+  "i": 6,
+  "start": 33.5,
+  "end": 39.76,
+  "text": "Árvores, telhados refletivos e superfícies permeáveis ajudam a reduzi-la."
+ },
+ {
+  "i": 7,
+  "start": 39.76,
+  "end": 42.92,
+  "text": "O asfalto continua liberando calor no escuro."
+ }
+]

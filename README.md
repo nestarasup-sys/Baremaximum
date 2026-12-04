@@ -42,3 +42,7 @@ O [acervo TubeMakers](references/tubemakers/README.md) é referência separada d
 Uso pessoal não concede licença de redistribuição para dependências, fontes, modelos, áudio, vídeo ou referências. Não versionar `node_modules`, caches, mídia pessoal, fontes sem direito ou segredos. O benchmark `benchmarks/PREMIUM-20.md` permanece congelado.
 
 MAX-000 foi aceita tecnicamente; MAX-001 READY. Ver [STATUS](orchestration/STATUS.md) para evidências e avaliação artística ainda pendente.
+
+## Skills de produção
+
+As nove Skills Baremaximum para o método completo e sua aplicação nativa em Remotion ficam em `.agents/skills/baremaximum-*`. Comece por `baremaximum-video`/`baremaximum-studio`; as especializações cobrem intake, roteiro/alinhamento, comparação visual, render, som, QC e pacote editorial. O mapa de oito fases, proveniência e limites está em `references/tubemakers/method-map.md`. São instruções manuais e arquivos de cena TSX; não adicionam um motor ou scheduler.
