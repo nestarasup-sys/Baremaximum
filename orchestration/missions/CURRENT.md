@@ -4,6 +4,7 @@ ID: MAX-001
 Status: REVIEW
 Executor: Codex
 Arquivo: [MAX-001.md](MAX-001.md)
-Relatório: ../reports/MAX-001.md
+Relatório: [MAX-001.md](../reports/MAX-001.md)
+Revisão: [MAX-001-review.md](../reports/MAX-001-review.md)
 
-MAX-000 encerrada tecnicamente. Titular autorizou MAX-001; segue a avaliação estética do Premium20 sem bloquear esta missão conforme autorização registrada. Leia os dois pacotes completos versionados em references/tubemakers/upstream, o WORKFLOW-MAP e a missão. Não iniciar MAX-002.
+Candidato entregue e CI verde. Corrigir ou comprovar A05 e A09 conforme revisão do orquestrador; manter escopo na produção atual. Não iniciar MAX-002 nem refazer engine. Aguardar revisão estética do titular ou autorização explícita para avançar tecnicamente.
